@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema base para la app del reloj -->
+    <style name="Theme.WearApp" parent="Theme.MaterialComponents.Light">
+        <!-- No uses SplashScreen en Wear -->
+    </style>
+
+    <!-- Elimina referencias al SplashScreen creando un stub vacío -->
+    <style name="Theme.SplashScreen" parent="Theme.DeviceDefault">
+    </style>
+
+</resources>
